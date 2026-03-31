@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>House of Villains - Quiz</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial;
+  text-align: center;
+  background: radial-gradient(circle, #1a001a, #000);
+  color: white;
+}
+
+h1 {
+  color: #b300ff;
+  text-shadow: 0 0 15px purple;
+}
+
+img {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 15px;
+  border: 3px solid #b300ff;
+  box-shadow: 0 0 15px purple;
+}
+
+button {
+  display: block;
+  margin: 10px auto;
+  padding: 12px;
+  width: 220px;
+  border-radius: 10px;
+  border: none;
+  background: #8000ff;
+  color: white;
+  font-size: 16px;
+}
+
+#pontos {
+  margin-top: 20px;
+  font-size: 20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>🏠 House of Villains</h1>
+<h2>De qual reality é esse vilão?</h2>
+
+<img id="imagem">
+<h2 id="nome"></h2>
+<div id="opcoes"></div>
+<div id="pontos">Pontos: 0</div>
+<h2 id="resultado"></h2>
+
+<script>
+
+let pontos = 0;
+let atual = 0;
+
+const viloes = [
+  {
+    nome: "Karol Conká",
+    img: "https://upload.wikimedia.org/wikipedia/commons/6/6e/Karol_Conka.jpg",
+    resposta: "BBB",
+    opcoes: ["A Fazenda", "BBB", "De Férias com o Ex"]
+  },
+  {
+    nome: "Juliette",
+    img: "https://upload.wikimedia.org/wikipedia/commons/7/7e/Juliette_Freire.jpg",
+    resposta: "BBB",
+    opcoes: ["BBB", "A Fazenda", "The Circle"]
+  },
+  {
+    nome: "Gil do Vigor",
+    img: "https://upload.wikimedia.org/wikipedia/commons/2/2f/Gil_do_Vigor.jpg",
+    resposta: "BBB",
+    opcoes: ["BBB", "A Fazenda", "Casamento às Cegas"]
+  },
+  {
+    nome: "Biel",
+    img: "https://upload.wikimedia.org/wikipedia/commons/5/5a/Biel.jpg",
+    resposta: "A Fazenda",
+    opcoes: ["BBB", "A Fazenda", "The Circle"]
+  },
+  {
+    nome: "MC Mirella",
+    img: "https://upload.wikimedia.org/wikipedia/commons/0/0c/MC_Mirella.jpg",
+    resposta: "A Fazenda",
+    opcoes: ["BBB", "A Fazenda", "De Férias com o Ex"]
+  },
+  {
+    nome: "Anitta",
+    img: "https://upload.wikimedia.org/wikipedia/commons/9/9c/Anitta_2022.jpg",
+    resposta: "Show dos Famosos",
+    opcoes: ["BBB", "A Fazenda", "Show dos Famosos"]
+  },
+  {
+    nome: "Sabrina Sato",
+    img: "https://upload.wikimedia.org/wikipedia/commons/0/0b/Sabrina_Sato.jpg",
+    resposta: "BBB",
+    opcoes: ["BBB", "A Fazenda", "The Circle"]
+  },
+  {
+    nome: "Grazi Massafera",
+    img: "https://upload.wikimedia.org/wikipedia/commons/2/2c/Grazi_Massafera.jpg",
+    resposta: "BBB",
+    opcoes: ["BBB", "A Fazenda", "De Férias
